@@ -40,3 +40,21 @@ You can rename every sensor how you like. Just click on the name and a popup app
 You can enable the Artemis feature to send the sensor values to [Artemis](https://artemis-rgb.com/).
 The [json plugin](https://github.com/Cheerpipe/Artemis.Plugins.Public/tree/master/src/Modules/Artemis.Plugins.Modules.Json) of Cheerpipe is required to be installed in Artemis for this feature to work. Download it on the Actions tab.
 Refer to the [Artemis docs](https://wiki.artemis-rgb.com/en/guides/user) to learn how to use these data.
+
+## Make new rule
+Click the plus sign in the bottom right corner to open the page for adding a new rule.
+* Only fan controllers which aren't in a rule are shown, you can use one fan in one rule
+* You can use several fans in one rule
+  * All fans will be set to the same speed in this case (RPM will differ, depending on the fans)
+* At least one temperature sensor and one fan need to be selected
+* The temperature and speed values need to go higher
+* All the values are limited from 0 to 100
+* At least the first values are required (this would set a static speed)
+* Depending on your fan (DC, not PWM), the fan might start spinning at 40%-50% speed
+  * Either stay with the lowest speed above this point, or change directly from 0% to 40% (set temp to 40 and speed 0, second values to temp 41 and speed 40%)
+* Generally there shouldn't be any need to set the speed to 80% or higher (but test your rules and set them accordingly)
+* Most of the PWM fans don't turn off at 0% speed (this can also depend on your motherboard)
+  * A workaround would be to set the PWM fans to DC in the BIOS, but I wouldn't recommend that
+* Make sure, that you have set the fan ports to DC or PWM in the BIOS according to the fans you plugged in
+* Disable automatic fan control for the fans you want to control with SuckControl
+  * Same for the graphics card in MSI Afterburner and Geforce Experience (ALT+Z)
