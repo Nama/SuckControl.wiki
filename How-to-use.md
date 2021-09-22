@@ -1,8 +1,8 @@
 This page describes how you can use SuckControl.
 
 ## Hardware
-SuckControl can only control what [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) is able to control.
-From my experience, all nvidia graphic cards work, but not AMDs 5000 and 6000 series. All motherboards I could test worked, too. But from the [issues](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/issues) it is clear, that there are not (properly) working motherboards, too.
+SuckControl can only control what [LibreHardwareMonitor](/LibreHardwareMonitor/LibreHardwareMonitor) is able to control.
+From my experience, all nvidia graphic cards work, but not AMDs 5000 and 6000 series. All motherboards I could test worked, too. But from the [issues](/LibreHardwareMonitor/LibreHardwareMonitor/issues) it is clear, that there are not (properly) working motherboards, too.
 
 I don't know if fan controllers are supported. Plugging the fans directly on to your motherboard works. Of course, if you plugged your fan to your PSU, you wont be able to control it.
 
