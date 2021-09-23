@@ -17,7 +17,7 @@ I don't know if fan controllers are supported. Plugging the fans directly on to 
 The interface is split into two parts. Rules and sensors.
 
 ### Rules
-![Rules](/Nama/SuckControl/blob/main/images/rules.jpg)
+![Rules](/Nama/SuckControl/blob/main/images/rules.jpg)  
 On the first start, there wont be any rules. Every rule is created by you. The header shows the temperature sensor and the first fan associated with this rule. Other fans aren't shown, but they are there.
 
 Under the temperature sensor the temperatures are shown which you set. Same goes for the values under the fan, but the values are the speed of the fan. The speed of the fans between two temperature sensors is calculated, the speed doesn't jumps from one step to the next one.
