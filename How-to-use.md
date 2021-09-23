@@ -6,6 +6,13 @@ From my experience, all nvidia graphic cards work, but not AMDs 5000 and 6000 se
 
 I don't know if fan controllers are supported. Plugging the fans directly on to your motherboard works. Of course, if you plugged your fan to your PSU, you wont be able to control it.
 
+## General preparations
+* Make sure, that you have set the fan ports to DC or PWM in the BIOS according to the fans you plugged in
+* Disable automatic fan control in the BIOS for the fans you want to control with SuckControl
+  * Same for the graphics card in MSI Afterburner and Geforce Experience (ALT+Z)
+* Most of the PWM fans don't turn off at 0% speed (this can also depend on your motherboard)
+  * A workaround would be to set the PWM fans to DC in the BIOS, but I wouldn't recommend that
+
 ## Interface
 The interface is split into two parts. Rules and sensors.
 
@@ -57,8 +64,3 @@ Click the plus sign in the bottom right corner to open the page for adding a new
 * Depending on your fan (DC, not PWM), the fan might start spinning at 40%-50% speed
   * Either stay with the lowest speed above this point, or change directly from 0% to 40% (set temp to 40 and speed 0, second values to temp 41 and speed 40%)
 * Generally there shouldn't be any need to set the speed to 80% or higher (but test your rules and set them accordingly)
-* Most of the PWM fans don't turn off at 0% speed (this can also depend on your motherboard)
-  * A workaround would be to set the PWM fans to DC in the BIOS, but I wouldn't recommend that
-* Make sure, that you have set the fan ports to DC or PWM in the BIOS according to the fans you plugged in
-* Disable automatic fan control for the fans you want to control with SuckControl
-  * Same for the graphics card in MSI Afterburner and Geforce Experience (ALT+Z)
