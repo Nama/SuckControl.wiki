@@ -2,7 +2,7 @@ This page describes how you can use SuckControl.
 
 ## Hardware
 SuckControl can only control what [LibreHardwareMonitor](/LibreHardwareMonitor/LibreHardwareMonitor) is able to control.
-From my experience, all nvidia graphic cards work, but not AMDs 5000 and 6000 series. All motherboards I could test worked, too. But from the [issues](/LibreHardwareMonitor/LibreHardwareMonitor/issues) it is clear, that there are not (properly) working motherboards, too.
+From my experience, all nvidia graphic cards work, but not AMDs 5000 and 6000 series. All motherboards I could test worked, too. But from the [issues](/LibreHardwareMonitor/LibreHardwareMonitor/issues) it is clear, that there are not (properly) working motherboards, too. Some NVMes seem to be reporting 0°C.
 
 I don't know if fan controllers are supported. Plugging the fans directly on to your motherboard works. Of course, if you plugged your fan to your PSU, you wont be able to control it.
 
@@ -10,6 +10,7 @@ I don't know if fan controllers are supported. Plugging the fans directly on to 
 The interface is split into two parts. Rules and sensors.
 
 ### Rules
+![Rules](/Nama/SuckControl/blob/main/images/rules.jpg)
 On the first start, there wont be any rules. Every rule is created by you. The header shows the temperature sensor and the first fan associated with this rule. Other fans aren't shown, but they are there.
 
 Under the temperature sensor the temperatures are shown which you set. Same goes for the values under the fan, but the values are the speed of the fan. The speed of the fans between two temperature sensors is calculated, the speed doesn't jumps from one step to the next one.
@@ -18,9 +19,12 @@ You can delete rules or turn them off.
 
 ### Sensors
 The sensors are split into three columns.
-* Fan controller speed sensors(0-100%)
+* Fan controller speed sensors (0-100%)
 * Fan speed sensors (RPM)
 * Temperature sensors (°C)
+
+![Sensors](/Nama/SuckControl/blob/main/images/sensors.jpg)
+
 
 #### Fan controller sensors
 The fan controller sensors have a slider to manually set a speed. This is never saved, testing only! This slider is disabled, if the fan controller is associated with an enabled rule. Disabling a rule enables the sliders.
