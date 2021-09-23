@@ -10,6 +10,9 @@ DC fans don't have the feature to be controllable and have 3 pins. The controlli
 ### PWM fans
 4 pin fans, which are controlled via a signal from the motherboard. They have a fixed range of RPM (200-1500RPM). Most of them can't be turned off, so the technical information should be checked before buying some.
 
+### Intake speed
+Always set the intake speed higher than the outtake speed, to avoid dust getting in from other holes of the case than from the intake fans.
+
 ## Goal
 That would be to lower the temperatures of the components, but since that's already given, the goal is to have _airflows_.
 
