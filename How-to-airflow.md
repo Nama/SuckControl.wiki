@@ -22,6 +22,7 @@ Hot air needs to get out so cold air can flow in. Putting all fans to intake is 
 Cables and even graphic cards can be in the way of the airflow. If there is one single fan on the front for intake, this air is flowing through the graphics card and wont reach the CPU. The graphics card has his own fans which will just take the air. Also the graphics cards are so large, that there just isn't any way for the air to reach the CPU.
 
 That means, that it is required to have two separate airflows. One on the upper part and one on the bottom part of the case. This shouldn't be a problem in most modern cases, if they don't have something between the graphics card and the front. Modern cases also allow to put fans in the upper and bottom front.
+![Airflow](/Nama/SuckControl/blob/main/images/airflows.jpg)
 
 ### Upper part (CPU)
 Tower coolers are considered to be the way to go, but this should apply to top-down coolers, too.
